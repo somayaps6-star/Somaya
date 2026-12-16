@@ -25,14 +25,9 @@
     </nav>
 </header>
 
-<!-- HERO SECTION -->
 <section class="hero" id="home">
-
     <div class="hero-text">
-
-        <span class="eyebrow">
-            DATA ANALYST • FINANCIAL ANALYSIS
-        </span>
+        <span class="eyebrow">DATA ANALYST • FINANCIAL ANALYSIS</span>
 
         <h1>
             Turning Complex Data Into Clear Business
@@ -44,14 +39,10 @@
             insights, structured reports, and smarter decisions.
         </p>
 
-        <a href="#projects" class="button">
-            Explore My Projects →
-        </a>
-
+        <a href="#projects" class="button">Explore My Projects →</a>
     </div>
 
     <div class="chart">
-
         <h3>BUSINESS PERFORMANCE</h3>
 
         <div class="bars">
@@ -66,14 +57,10 @@
         </div>
 
         <p>↗ DATA-DRIVEN GROWTH</p>
-
     </div>
-
 </section>
 
-<!-- ABOUT SECTION -->
 <section class="about" id="about">
-
     <h2>About Me</h2>
 
     <p>
@@ -82,10 +69,8 @@
         I enjoy transforming data into useful insights that support
         informed business decisions.
     </p>
-
 </section>
 
-<!-- PROJECTS SECTION -->
 <section class="projects" id="projects">
 
     <h2>Selected Projects</h2>
@@ -96,14 +81,88 @@
     </p>
 
     <div class="cards" id="project-list">
+        <p class="loading">Loading projects...</p>
+    </div>
 
-        <!-- JavaScript will display projects here -->
+    <!-- ADMIN AREA -->
+    <div class="admin-access">
+        <button id="admin-login-toggle" class="admin-button">
+            Admin Login
+        </button>
+    </div>
+
+    <div id="admin-panel" class="admin-panel hidden">
+
+        <h2>Project Management</h2>
+
+        <div id="login-area">
+
+            <h3>Admin Login</h3>
+
+            <form id="login-form">
+
+                <label>Email</label>
+                <input type="email" id="admin-email" required>
+
+                <label>Password</label>
+                <input type="password" id="admin-password" required>
+
+                <button type="submit" class="button">
+                    Login
+                </button>
+
+            </form>
+
+        </div>
+
+        <div id="management-area" class="hidden">
+
+            <h3 id="form-title">Add New Project</h3>
+
+            <form id="project-form">
+
+                <input type="hidden" id="project-id">
+
+                <label>Project Title</label>
+                <input type="text" id="project-title" required>
+
+                <label>Description</label>
+                <textarea id="project-description" required></textarea>
+
+                <label>Category</label>
+                <input type="text" id="project-category">
+
+                <label>Tools</label>
+                <input type="text" id="project-tools">
+
+                <label>Image URL</label>
+                <input type="url" id="project-image">
+
+                <label>Project URL</label>
+                <input type="url" id="project-url">
+
+                <button type="submit" class="button">
+                    Save Project
+                </button>
+
+                <button type="button" id="cancel-edit" class="cancel-button">
+                    Cancel
+                </button>
+
+            </form>
+
+            <button id="logout-button" class="logout-button">
+                Logout
+            </button>
+
+        </div>
+
+        <p id="admin-message" role="status"></p>
 
     </div>
 
 </section>
 
-<!-- SERVICES SECTION -->
 <section class="services" id="services">
 
     <h2>My Services</h2>
@@ -112,30 +171,23 @@
 
         <div class="card">
             <h3>Financial Analysis</h3>
-            <p>
-                Financial reports and performance analysis.
-            </p>
+            <p>Financial reports and performance analysis.</p>
         </div>
 
         <div class="card">
             <h3>Data Analysis</h3>
-            <p>
-                Data cleaning, analysis, and visualization.
-            </p>
+            <p>Data cleaning, analysis, and visualization.</p>
         </div>
 
         <div class="card">
             <h3>Statistical Analysis</h3>
-            <p>
-                Research data analysis using SPSS.
-            </p>
+            <p>Research data analysis using SPSS.</p>
         </div>
 
     </div>
 
 </section>
 
-<!-- CONTACT SECTION -->
 <section class="contact" id="contact">
 
     <h2>Let's Work Together</h2>
@@ -149,9 +201,7 @@
         Contact Me →
     </a>
 
-    <p class="email">
-        abuibaid.somaya@gmail.com
-    </p>
+    <p class="email">abuibaid.somaya@gmail.com</p>
 
     <a href="https://www.linkedin.com/in/somaya-abuibaid/en/"
        target="_blank"
@@ -165,7 +215,10 @@
     © 2026 Somaya AbuIbaid. All rights reserved.
 </footer>
 
-<!-- JAVASCRIPT -->
+<!-- Supabase Library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Your JavaScript -->
 <script src="script.js"></script>
 
 </body>
